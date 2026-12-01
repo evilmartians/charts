@@ -3,6 +3,18 @@ entries:
   aks-node-pools:
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-01T14:27:44.910316538Z"
+    description: Node Pools for AKS node auto-provisioning
+    digest: 21ce3aec20c8a4f8e383c4159a42a5428ff081c6f2cd4d27af684e172a6fc1f4
+    maintainers:
+    - email: deponian@evilmartians.com
+      name: Ilya Cherepanov
+    name: aks-node-pools
+    urls:
+    - https://github.com/evilmartians/charts/releases/download/aks-node-pools-0.3.0/aks-node-pools-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2026-11-24T15:49:40.21577242Z"
     description: Node Pools for AKS node auto-provisioning
     digest: a51558522b0bd16be2fff46f938ca5e0878a40facbc15890b13a7cbc34956edb
@@ -1133,4 +1145,4 @@ entries:
     urls:
     - https://github.com/evilmartians/charts/releases/download/priority-classes-0.1.0/priority-classes-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-24T15:49:40.215872651Z"
+generated: "2026-12-01T14:27:44.910514858Z"
