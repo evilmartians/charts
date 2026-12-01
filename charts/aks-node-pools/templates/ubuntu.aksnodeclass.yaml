@@ -10,7 +10,7 @@ spec:
   # on Kubernetes 1.36 and earlier. Since 1.37 it enables LocalDNS if the cluster passes compatibility
   # checks, like AKS does for the system node pool. https://learn.microsoft.com/azure/aks/localdns-custom
   localDNS:
-    mode: Preferred
+    mode: Required
     kubeDNSOverrides:
       - zone: .
         cacheDuration: 3600s
